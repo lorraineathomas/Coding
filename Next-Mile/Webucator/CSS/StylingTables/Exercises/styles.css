@@ -115,10 +115,22 @@ aside label {
   text-align: right;
 }
 
+caption {
+  font-size: 2rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
 #running-log {
   background: white;
-  border: 1px solid black;
   table-layout: fixed;
+}
+
+table,
+th,
+td {
+  border: solid black 1px;
+  padding: 0.2rem;
 }
 
 tbody tr:nth-child(odd) {
