@@ -5,7 +5,11 @@ html {
 body {
   background-image: url(images/runners.png);
   background-size: cover;
-  font: 1rem/1.3 Verdana, Geneva, Tahoma, sans-serif;
+  font:
+    1rem/1.3 Verdana,
+    Geneva,
+    Tahoma,
+    sans-serif;
 }
 
 nav {
@@ -13,7 +17,7 @@ nav {
   background-color: white;
   border: solid rgb(110, 78, 226) 0.1rem;
   border-radius: 1rem;
-  box-shadow: 0.5rem 0.5rem 1rem rgb(110, 78, 226, .5);
+  box-shadow: 0.5rem 0.5rem 1rem rgb(110, 78, 226, 0.5);
   margin: 1rem;
   width: 40%;
 }
@@ -81,7 +85,8 @@ article p:first-of-type::first-letter {
   font-weight: bold;
 }
 
-a, a:visited {
+a,
+a:visited {
   color: blue;
 }
 
@@ -106,8 +111,18 @@ aside label {
   border: 1px dashed rgb(110, 78, 226);
   border-radius: 1em;
   margin: 0 1rem;
-  padding: .5rem 1rem;
+  padding: 0.5rem 1rem;
   text-align: right;
+}
+
+#running-log {
+  background: white;
+  border: 1px solid black;
+  table-layout: fixed;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #ccc;
 }
 
 footer {

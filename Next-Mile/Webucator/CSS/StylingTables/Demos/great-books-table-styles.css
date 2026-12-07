@@ -47,5 +47,5 @@ tbody td:first-child {
 }
 
 tbody tr:nth-child(odd) {
-  background-color: #ccc;
+  background-color: #ccccccb4;
 }
