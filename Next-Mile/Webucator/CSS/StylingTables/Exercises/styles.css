@@ -123,7 +123,14 @@ caption {
 
 #running-log {
   background: white;
+  border-collapse: collapse;
+  font:
+    0.9rem ui-serif,
+    Times,
+    serif;
+  margin: auto;
   table-layout: fixed;
+  width: 700px;
 }
 
 table,
