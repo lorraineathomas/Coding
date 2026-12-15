@@ -57,9 +57,10 @@ div {
 :target {
   /* Set z-index of targeted element to 100 */
   z-index: 100;
+  background-color: red;
 }
 
 /* Add text to targeted element */
 :target::after {
-  content: "(z-index: 100)"
+  content: "(z-index: 100)";
 }
