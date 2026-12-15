@@ -3,7 +3,7 @@ html {
 }
 
 body {
-  background: aliceblue;
+  background: rgb(118, 149, 110);
 }
 
 header {
@@ -34,13 +34,14 @@ header nav {
   width: 140px;
 }
 
-nav, 
+nav,
 nav ul,
 nav ol {
   margin: 0;
 }
 
-a, a:visited {
+a,
+a:visited {
   color: blue;
   text-decoration: none;
 }
@@ -90,6 +91,10 @@ article img {
   margin: 0.5rem 0 0.5rem 0.2rem;
 }
 
+article img:hover {
+  transition: opacity 0.2s ease;
+}
+
 article p:last-child::after {
   content: "";
   display: block;
@@ -121,7 +126,7 @@ section::after {
 }
 
 a.back-to-top:active {
-  color:#cce;
+  color: #cce;
   border-width: 0 0.1rem 0.1rem 0;
 }
 
@@ -165,6 +170,6 @@ footer a {
   margin: 0.4rem;
 }
 
-footer a[href^='mailto'] {
+footer a[href^="mailto"] {
   margin: 0;
 }
