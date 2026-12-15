@@ -34,13 +34,14 @@ header nav {
   width: 140px;
 }
 
-nav, 
+nav,
 nav ul,
 nav ol {
   margin: 0;
 }
 
-a, a:visited {
+a,
+a:visited {
   color: blue;
   text-decoration: none;
 }
@@ -55,7 +56,7 @@ a:active {
 
 main {
   background: white;
-  margin: 1rem auto;
+  margin: 1rem auto 11rem;
   min-width: 500px;
   padding: 1rem;
   width: 80%;
@@ -85,6 +86,11 @@ article:target h3 {
   text-decoration: underline;
 }
 
+img {
+  float: left;
+  margin: 20px;
+}
+
 a.back-to-top {
   background: rgb(158, 170, 202);
   border: rgb(70, 70, 100);
@@ -103,7 +109,7 @@ a.back-to-top {
 }
 
 a.back-to-top:active {
-  color:#cce;
+  color: #cce;
   border-width: 0 0.1rem 0.1rem 0;
 }
 
@@ -134,6 +140,9 @@ footer {
   width: 100%;
   margin: 0 -1rem;
   padding: 0.2rem 1rem;
+
+  position: fixed;
+  bottom: 0;
 }
 
 footer h2 {
