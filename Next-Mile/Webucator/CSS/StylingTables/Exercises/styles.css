@@ -133,7 +133,32 @@ caption {
   width: 700px;
 }
 
+#running-log thead {
+  background: #557;
+  color: white;
+  text-decoration: none;
+}
+
+#running-log tfoot td {
+  background-color: rgb(116, 116, 198);
+  padding: 0.5rem;
+  text-align: center;
+}
+
+#running-log tfoot a {
+  background: rgb(170, 170, 202);
+  border: rgb(70, 70, 100);
+  border-radius: 0.5rem;
+  border-style: none solid solid none;
+  border-width: 0 0.2rem 0.2rem 0;
+  color: black;
+  font-size: 1.1rem;
+  padding: 0.2rem 2rem;
+  text-decoration: none;
+}
+
 table,
+tr,
 th,
 td {
   border: solid black 1px;
@@ -141,7 +166,7 @@ td {
 }
 
 tbody tr:nth-child(odd) {
-  background-color: #ccc;
+  background-color: #cce;
 }
 
 footer {
