@@ -75,6 +75,17 @@ section {
   width: 98%;
 }
 
+section h2 img {
+  position: relative;
+  left: 0;
+}
+
+section:target h2 img {
+  position: relative;
+  left: 500px;
+  transition: left 5s;
+}
+
 article {
   border: 1px solid black;
   margin: 1rem auto;
