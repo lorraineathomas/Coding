@@ -83,7 +83,7 @@ section h2 img {
 section:target h2 img {
   position: relative;
   left: 500px;
-  transition: left 5s;
+  /*transition: left 5s;*/
 }
 
 article {
@@ -100,10 +100,13 @@ article:target h3 {
 article img {
   float: right;
   margin: 0.5rem 0 0.5rem 0.2rem;
+  opacity: 1;
+  transition: opacity 0.2s ease;
 }
 
 article img:hover {
-  transition: opacity 0.2s ease;
+  /*transition: opacity 0.2s ease;*/
+  opacity: 0.5;
 }
 
 article p:last-child::after {

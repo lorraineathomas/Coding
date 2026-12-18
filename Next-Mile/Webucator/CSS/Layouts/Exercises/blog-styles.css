@@ -39,13 +39,14 @@ header nav {
   width: 140px;
 }
 
-nav, 
+nav,
 nav ul,
 nav ol {
   margin: 0;
 }
 
-a, a:visited {
+a,
+a:visited {
   color: blue;
   text-decoration: none;
 }
@@ -73,6 +74,17 @@ main nav {
   padding: 0.5rem;
 }
 
+#gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+section div img {
+  width: 200px;
+  height: auto;
+  margin: 10px;
+}
+
 section {
   border-top: 0.2rem solid black;
   padding: 1%;
@@ -89,7 +101,9 @@ section:target h2 img {
   left: 100px;
   position: relative;
   transform: scale(-1, 1) translate(100px);
-  transition: left 1s, transform 1s 1s linear;
+  transition:
+    left 1s,
+    transform 1s 1s linear;
 }
 
 article {
@@ -144,7 +158,7 @@ a.back-to-top:hover {
 }
 
 a.back-to-top:active {
-  color:#cce;
+  color: #cce;
   border-width: 0 0.1rem 0.1rem 0;
 }
 
@@ -189,6 +203,6 @@ footer a {
   margin: 0.4rem;
 }
 
-footer a[href^='mailto'] {
+footer a[href^="mailto"] {
   margin: 0;
 }
