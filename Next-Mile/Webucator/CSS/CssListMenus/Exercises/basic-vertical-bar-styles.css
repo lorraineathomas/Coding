@@ -1,0 +1,30 @@
+body {
+  background: aliceblue;
+}
+
+nav {
+  background: white;
+  margin: 0 -0.5rem;
+  position: absolute;
+  top: 4rem;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  display: block;
+  padding: 1rem;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background: green;
+}
+
+nav a:active {
+  color: orange;
+}
